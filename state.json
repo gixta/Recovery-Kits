@@ -1,0 +1,102 @@
+{
+  "daily_target": 3,
+  "created": [
+    {
+      "title": "Relapse Prevention Reset Kit",
+      "slug": "relapse-prevention-reset-kit",
+      "date": "2026-05-09",
+      "folder": "/opt/data/recovery-kit-factory/kits/2026-05-09/relapse-prevention-reset-kit",
+      "files": [
+        "README.md",
+        "facilitator-guide.md",
+        "client-handout.md",
+        "worksheet.md",
+        "discussion-cards.md",
+        "closing-reflection.md",
+        "PDFs/facilitator-materials.pdf",
+        "PDFs/client-materials.pdf"
+      ]
+    },
+    {
+      "title": "Cravings Surfing Skills Group Kit",
+      "slug": "cravings-surfing-skills-group-kit",
+      "date": "2026-05-09",
+      "folder": "/opt/data/recovery-kit-factory/kits/2026-05-09/cravings-surfing-skills-group-kit",
+      "files": [
+        "README.md",
+        "facilitator-guide.md",
+        "client-handout.md",
+        "worksheet.md",
+        "discussion-cards.md",
+        "closing-reflection.md",
+        "PDFs/facilitator-materials.pdf",
+        "PDFs/client-materials.pdf"
+      ]
+    },
+    {
+      "title": "Boundaries Without Guilt Group Kit",
+      "slug": "boundaries-without-guilt-group-kit",
+      "date": "2026-05-09",
+      "folder": "/opt/data/recovery-kit-factory/kits/2026-05-09/boundaries-without-guilt-group-kit",
+      "files": [
+        "README.md",
+        "facilitator-guide.md",
+        "client-handout.md",
+        "worksheet.md",
+        "discussion-cards.md",
+        "closing-reflection.md",
+        "PDFs/facilitator-materials.pdf",
+        "PDFs/client-materials.pdf"
+      ]
+    },
+    {
+      "title": "Relapse Prevention Reset Kit",
+      "path": "/opt/data/recovery-kit-factory/kits/2026-05-09/relapse-prevention-reset-kit"
+    },
+    {
+      "title": "Cravings Surfing Skills Group Kit",
+      "path": "/opt/data/recovery-kit-factory/kits/2026-05-09/cravings-surfing-skills-group-kit"
+    },
+    {
+      "title": "Boundaries Without Guilt Group Kit",
+      "path": "/opt/data/recovery-kit-factory/kits/2026-05-09/boundaries-without-guilt-group-kit"
+    }
+  ],
+  "next_topics": [
+    "Shame to Repair Group Kit",
+    "Triggers and Early Warning Signs Kit",
+    "Emotional Regulation in Recovery Kit",
+    "Rebuilding Trust After Relapse Kit",
+    "Values and Motivation Recovery Kit",
+    "Stress Without Substances Kit",
+    "Support Network Mapping Kit",
+    "Anger and Recovery Skills Kit",
+    "Sleep Hygiene in Early Recovery Kit"
+  ],
+  "last_run": {
+    "date": "2026-05-09",
+    "count": 3,
+    "titles": [
+      "Relapse Prevention Reset Kit",
+      "Cravings Surfing Skills Group Kit",
+      "Boundaries Without Guilt Group Kit"
+    ]
+  },
+  "last_batch": {
+    "date": "2026-05-09",
+    "kits": [
+      {
+        "title": "Relapse Prevention Reset Kit",
+        "path": "/opt/data/recovery-kit-factory/kits/2026-05-09/relapse-prevention-reset-kit"
+      },
+      {
+        "title": "Cravings Surfing Skills Group Kit",
+        "path": "/opt/data/recovery-kit-factory/kits/2026-05-09/cravings-surfing-skills-group-kit"
+      },
+      {
+        "title": "Boundaries Without Guilt Group Kit",
+        "path": "/opt/data/recovery-kit-factory/kits/2026-05-09/boundaries-without-guilt-group-kit"
+      }
+    ]
+  }
+}
